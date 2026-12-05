@@ -60,15 +60,6 @@
 
 <br><br>
 
-### Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kamikaze1120&amp;bg_color=151411&amp;color=a29c8f&amp;line=c9a46a&amp;point=eee8dc&amp;area=true&amp;area_color=c9a46a&amp;hide_border=true&amp;custom_title=Contributions%2C%20last%2030%20days">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kamikaze1120&amp;bg_color=f6f2ea&amp;color=6f6a60&amp;line=a07a3c&amp;point=1d1b18&amp;area=true&amp;area_color=a07a3c&amp;hide_border=true&amp;custom_title=Contributions%2C%20last%2030%20days" width="100%" alt="Contribution activity over the last 30 days">
-</picture>
-
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/colophon-dark.svg">
   <img src="./assets/colophon-light.svg" width="100%" alt="">
